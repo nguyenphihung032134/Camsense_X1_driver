@@ -1,3 +1,5 @@
-camsense_x1
-Camsense_X1-master.zip
-camsense-X1-master2.zip
+# Ignore folders
+camsense_x1/
+
+# Ignore zip files
+*.zip
